@@ -2,7 +2,7 @@
 
 ## Instruction on purchasing and setting up a Raspberry Pi (RPi)
 
-Raspberry Pi Purchase Guide/Recommendations
+# Raspberry Pi Purchase Guide/Recommendations
 
 ### RPi Recommended Specs
 * Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM)
