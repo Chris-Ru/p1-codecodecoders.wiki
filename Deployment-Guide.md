@@ -58,7 +58,6 @@ $ mvn -version
 ### If one of these aren't working or installing properly, check that your linux OS is up-to-date
 </details>
 
-## Clone, build and test Java Web Application
 <details>
   <summary>Clone, build and test Java Web Application</summary>
 
