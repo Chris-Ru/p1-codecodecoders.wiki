@@ -62,8 +62,8 @@ $ mvn -version
 </details>
 
 ## Clone, build and test Java Web Application
-
-### Clone and build repository
+<details>
+<summary>Clone and build repository</summary>
 
 $ cd
 
@@ -83,6 +83,8 @@ $ java -jar p1-codecodecoders/target/coders-0.0.1-SNAPSHOT.jar
 ### Test on localhost browser
 
 localhost:8080
+
+<details>
 
 ## Prepare Java Web Application for Internet access
 
