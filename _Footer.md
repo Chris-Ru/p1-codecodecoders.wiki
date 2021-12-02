@@ -9,30 +9,23 @@
 * 3.5A USB-C Raspberry Pi 4 Power Supply (US Plug)
 * USB-C PiSwitch (On/Off Power Switch for Raspberry Pi 4)(OPTIONAL)
 * Micro HDMI to Full HDMI Cable
+Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements.
 
-          Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements. There is a new option on raspberrypi.org that describes RPi as built into a keybaord (could be bulky in my use cases).
-          <br>
-          <a href="https://www.amazon.com/CanaKit-Raspberry-Starter-PRO-Kit/dp/B08QQ5KY1J/ref=sr_1_6?keywords=raspberry+pi+4&qid=1638205425&sr=8-6" style="color:blue">RPi 4 full kit</a>
-        </details>
-
-        <details>
-          <summary>Click for Raspberry Pi 4 OS and Software!</summary>
-
-          RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  At boot select Raspberry Pi OS and you are on your way.  Since this will be private IP host on your home network, ultimately Port Forwarding is required to make your machine visible to the Internet.
-          <br><br>
-          VNC Viewer can connect to the RPi for desktop display.  This is a full desktop remote display tool, SSH is a terminal only option.  RealVNC lets you share full desktop with cohorts.  If you reboot RPi, you need a monitor connected at reboot to maintain VNC screen share functionality.  Reboot will cause screen buffer not to be recognized unless HDMI is present.  There may be a dummy (mini) HDMI plug that could overcomee this issue.  Otherwise, after setup your RPi could be headless.
-        </details>
+[RPi 4 Full Kit](https://www.amazon.com/CanaKit-Raspberry-Starter-PRO-Kit/dp/B08QQ5KY1J/ref=sr_1_6?keywords=raspberry+pi+4&qid=1638205425&sr=8-6)
 
 
-        <h2>Setting up Java Web Application</h2>
-        <details>
-          <summary>Java setup, Maven build and Runtime Test!</summary>
+RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  At boot select Raspberry Pi OS and you are on your way.  Since this will be private IP host on your home network, ultimately Port Forwarding is required to make your machine visible to the Internet.
 
-          <h3>Java is two pieces (JDK and JRE), both parts are needed in order to run and build</h3>
+VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full desktop remote display tool, whereas SSH is a terminal only option.  RealVNC lets you share full desktop with others(this is limited if you are using a free account). If you boot/reboot RPi, you need a monitor connected at reboot to maintain VNC screen share functionality, unless you have already set it to automatically set resolution when turned back on. This allows for the RPi to stay headless despite it being restarted or powered back on after losing power.
 
-          <p>$ sudo apt update</p>
-          <p>$ sudo apt upgrade</p>
+## Setting up Java Web Application
 
+### Java setup, Maven build, and Runtime Test
+
+### Java is two pieces (JDK and JRE), both parts are needed in order to run and build
+
+$ sudo apt update
+$ sudo apt upgrade
 
           <h3>Install Java Runtime Environment</h3>
 
