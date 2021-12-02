@@ -54,117 +54,121 @@ $ mvn -version
 
 ### If one of these aren't working or installing properly, check that your linux OS is up-to-date
 
-        <details>
-          <summary>Clone, build and test Java Web Application</summary>
+## Clone, build and test Java Web Application
 
-          <h3>Clone and build repository</h3>
+### Clone and build repository
 
-          <p>$ cd</p>
-          <p>$ git clone https://github.com/Chris-Ru/p1-codecodecoders.git</p>
-          <p>$ cd p1-codecodecoders</p>
-          <p>$ sudo mvn package</p>
+$ cd
 
+$ git clone https://github.com/Chris-Ru/p1-codecodecoders.git
 
-          <h3>Run your java project, after test ctl-C to stop service</h3>
+$ cd p1-codecodecoders
 
-          <p>$ cd</p>
-          <p>$ java -jar p1-codecodecoders/target/coders-0.0.1-SNAPSHOT.jar</p>
+$ sudo mvn package
 
 
-          <h3>Test on localhost browser</h3>
+### Run your java project, after test ctl-C to stop service
 
-          <p>localhost:8080</p>
+$ cd
+$ java -jar p1-codecodecoders/target/coders-0.0.1-SNAPSHOT.jar
 
-        </details>
 
+### Test on localhost browser
 
-        <h2>Prepare Java Web Application for Internet access</h2>
-        <details>
-          <summary>Establish a service to enable Java Web Application to always run on Server!</summary>
-          <p>To run and start application automatically it will require a the JAR file from previous step to run from a .service file.
+localhost:8080
+
+## Prepare Java Web Application for Internet access
+
+### Establish a service to enable Java Web Application to always run on Server
+
+To run and start application automatically it will require a the JAR file from previous step to run from a .service file.
+
           In this service file we are providing details of the java runtime service:
+
             start after “network.target” has been started
+
             the ExecStart is the same as command you validated to executes JAR</p>
-            <br>
-          <p>Create a 'service' file as administrator:</p>
-          <UL>
-            <li>sudo nano <filename> </li>
-            <li>change nighthawk_csa reference or jar file name as applicable to your project</li>
-            <li>replace User=pi with User=ubuntu if applicable</li>
-          </UL>
 
-          <h3>File is located at /etc/systemd/system/nighthawk_csa.service.</h3>
+Create a 'service' file as administrator:
 
-          <p>[Unit]</p>
-          <p>Description=Java</p>
-          <p>After=network.target</p>
-
-          <p>[Service]</p>
-          <p>User=ubuntu</p>
-          <p>Restart=always</p>
-          <p>ExecStart=java -jar /home/ubuntu/nighthawk_csa/target/csa-0.0.1-SNAPSHOT.jar</p>
-
-          <p>[Install]</p>
-          <p>WantedBy=multi-user.target</p>
-
-          <h3>Run and enable your service file</h3>
-
-          <p>$ sudo systemctl start nighthawk_csa</p>
-          <p>$ systemctl status nightawk_csa</p>
+1. $ sudo nano
+2. change nighthawk_csa reference or jar file name as applicable to your project
+3. replace User=pi with User=ubuntu if applicable
 
 
-          <h3>If succesfull, enable your service file to be persistant on machine</h3>
+### File is located at /etc/systemd/system/(your file name).service.
 
-          <p>$ sudo systemctl enable nighthawk_csa</p>
+[Unit]
 
-        </details>
+Description=Java
 
-        <details>
-          <summary>Enable Nginx to retrieve Java Web Application on external request (Reverse Proxy)!</summary>
+After=network.target
 
-          <h3>File is located at /etc/nginx/sites-available/nighthawk_csa</h3>
+[Service]
 
-          <p>server {</p>
-          <p style="text-indent: 40px">listen 80;</p>
-          <p style="text-indent: 40px">server_name csa.nighthawkcoders.cf;</p>
+User=ubuntu
+Restart=always
+ExecStart=java -jar /home/ubuntu/(Your project name)/target/csa-0.0.1-SNAPSHOT.jar
 
-          <p style="text-indent: 40px">location / {</p>
-          <p style="text-indent: 40px">proxy_pass http://localhost:8080;</p>
-          <p>}</p>
+[Install]
+WantedBy=multi-user.target
 
-          <h3>Test the configuration to make sure there are no errors:</h3>
+### Run and enable your service file
 
-          <p>$ sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled</p>
-          <p>$ sudo nginx -t</p>
+$ sudo systemctl start (Your file name)
 
-          <h3>If there are no errors, restart NGINX so the changes take effect:</h3>
+$ systemctl status (Your file name)
 
-          <p>$ sudo systemctl restart nginx</p>
 
-        </details>
+### If successful, enable your service file to be persistent on machine
 
-        <h2>Prepare Internet to route to Nginx server</h2>
-        <details>
-          <summary>Goto freenom.com and register your public IP Address to a Domain!</summary>
+$ sudo systemctl enable (Your file name)
+
+
+## Enable Nginx to retrieve Java Web Application on external request (Reverse Proxy)
+
+### File is located at /etc/nginx/sites-available/(Your file name)
+
+server {
+
+listen 80;
+
+server_name (Your domain name);
+
+location / {
+
+proxy_pass http://localhost:8080;
+
+}
+
+### Test the configuration to make sure there are no errors:
+
+$ sudo ln -s /etc/nginx/sites-available/nighthawk_csa /etc/nginx/sites-enabled
+
+$ sudo nginx -t
+
+### If there are no errors, restart NGINX so the changes take effect:
+
+$ sudo systemctl restart nginx
+
+## Prepare Internet to route to Nginx server
+
+Goto freenom.com and register your public IP Address to a Domain
 
           - Domain and Public IP Address match your nginx configuration files
-          <br>
+
           + REPLACE freenom config with your-domain and your-public-ip, make one or more a records for each project
 
-          <h4>This illustration shows configuration of A records within the domain</h4>
-          <img th:src="@{images/freenom.png}" style="width: 1205px;height: 500px;">
-        </details>
+This illustration shows configuration of A records within the domain
 
-        <details>
-          <summary>Port Forward your public IP address access to your Nginx/RPi server!</summary>
+![Freenom](https://github.com/Chris-Ru/p1-codecodecoders/blob/master/src/main/resources/static/images/freenom.png)
+
+Port Forward your public IP address access to your Nginx/RPi server
 
           - Your Public IP Address needs to connect to your host on Private IP network through Port Forwarding
-          <br>
+
           + PROCESS will vary on every home network, but basic premis is to Port forward external port 80 to your Private Host (aka RPi) on internal port 80
 
 
-          <h4>This illustration shows configuration of HTTP, as well as some other common service to access a Private IP host computer through port forwarding.  It is always recommended to minimize access points from internet to your home network.</h4>
-          <img th:src="@{images/portforward.png}" width="600">
-        </details>
-      </div>
-    </div>
+This illustration shows configuration of HTTP, as well as some other common service to access a Private IP host computer through port forwarding.  It is always recommended to minimize access points from internet to your home network.
+![portforward](https://github.com/Chris-Ru/p1-codecodecoders/blob/master/src/main/resources/static/images/portforward.png)
