@@ -23,9 +23,8 @@ VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full
 
 </details>
 
-<details>
 ## Setting up Java Web Application
-
+<details>
 <summary>Java setup, Maven build, and Runtime Test</summary>
 
 ### Java is two pieces (JDK and JRE), both parts are needed in order to run and build
