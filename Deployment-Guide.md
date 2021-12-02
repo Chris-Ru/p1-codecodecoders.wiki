@@ -23,7 +23,8 @@ VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full
 
 </details>
 
-## Setting up Java Web Application
+<details>
+<summary>Setting up Java Web Application</summary>
 
 ### Java setup, Maven build, and Runtime Test
 
@@ -58,6 +59,8 @@ $ sudo apt install maven
 $ mvn -version
 
 ### If one of these aren't working or installing properly, check that your linux OS is up-to-date
+
+</details>
 
 ## Clone, build and test Java Web Application
 
