@@ -84,11 +84,13 @@ $ java -jar p1-codecodecoders/target/coders-0.0.1-SNAPSHOT.jar
 
 localhost:8080
 
-<details>
+</details>
 
 ## Prepare Java Web Application for Internet access
 
-### Establish a service to enable Java Web Application to always run on Server
+<details>
+
+<summary>Establish a service to enable Java Web Application to always run on Server</summary
 
 To run and start application automatically it will require a the JAR file from previous step to run from a .service file.
 
