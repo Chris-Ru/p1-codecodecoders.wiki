@@ -83,11 +83,11 @@ localhost:8080
 
 To run and start application automatically it will require a the JAR file from previous step to run from a .service file.
 
-          In this service file we are providing details of the java runtime service:
+In this service file we are providing details of the java runtime service:
 
-            start after “network.target” has been started
+  start after “network.target” has been started
 
-            the ExecStart is the same as command you validated to executes JAR</p>
+  the ExecStart is the same as command you validated to executes JAR</p>
 
 Create a 'service' file as administrator:
 
