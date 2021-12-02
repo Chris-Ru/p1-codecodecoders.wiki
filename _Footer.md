@@ -25,6 +25,7 @@ VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full
 ### Java is two pieces (JDK and JRE), both parts are needed in order to run and build
 
 $ sudo apt update
+
 $ sudo apt upgrade
 
           <h3>Install Java Runtime Environment</h3>
