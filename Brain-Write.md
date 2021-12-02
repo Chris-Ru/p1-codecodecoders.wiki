@@ -4,4 +4,5 @@
 - Sports API 
 - BMI calculator integrated 
 - Database with search bar 
-- S CSS integration 
+- SCSS integration 
+- Rating created 
