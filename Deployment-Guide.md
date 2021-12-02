@@ -149,16 +149,6 @@ If there are no errors, restart NGINX so the changes take effect:
   
 </details>
 
-### Test the configuration to make sure there are no errors:
-
-$ sudo ln -s /etc/nginx/sites-available/p1-codecodecoders /etc/nginx/sites-enabled
-
-$ sudo nginx -t
-
-### If there are no errors, restart NGINX so the changes take effect:
-
-$ sudo systemctl restart nginx
-
 ## Prepare Internet to route to Nginx server
 <details>
   <summary>Goto freenom.com and register your public IP Address to a Domain!</summary>
