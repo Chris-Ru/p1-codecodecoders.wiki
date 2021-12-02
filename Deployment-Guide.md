@@ -21,6 +21,8 @@ RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  
 
 VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full desktop remote display tool, whereas SSH is a terminal only option.  RealVNC lets you share full desktop with others(this is limited if you are using a free account). If you boot/reboot RPi, you need a monitor connected at reboot to maintain VNC screen share functionality, unless you have already set it to automatically set resolution when turned back on. This allows for the RPi to stay headless despite it being restarted or powered back on after losing power.
 
+</details>
+
 ## Setting up Java Web Application
 
 ### Java setup, Maven build, and Runtime Test
