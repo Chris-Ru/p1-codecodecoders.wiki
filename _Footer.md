@@ -1,28 +1,17 @@
-<div class="center-block" style="margin: 2% 3% 3%; font-family: gilroy,serif;">
+# Deployment Guide
 
-    <div class="col-12" style="text-align: center;">
-      <a href="https://github.com/Chris-Ru/p1-codecodecoders" target="_blank" class="standard-link">
-        <p class="lead">View on Github <span class="fa fa-github"></span></p>
-      </a>
-    </div>
+## Instruction on purchasing and setting up a Raspberry Pi (RPi)
 
-    <div class="jumbotron justify-content-left row">
-      <div class="col-12">
-        <h1>Deployment Guide</h1>
+Raspberry Pi Purchase Guide/Recommendations
 
-        <h2>Instruction on purchasing and setting up a Raspberry Pi (RPi)</h2>
-        <details>
-          <summary>Click for Raspberry Pi 4 purchase!</summary>
+### RPi Recommended Specs
+* Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM)
+* 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader
+* Raspberry Pi 4 Case
+* 3.5A USB-C Raspberry Pi 4 Power Supply (US Plug)
+* USB-C PiSwitch (On/Off Power Switch for Raspberry Pi 4)(OPTIONAL)
+* Micro HDMI to Full HDMI Cable
 
-          <h3>RPi recommended specs</h3>
-          <OL>
-            <li> Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM)</li>
-            <li> 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader</li>
-            <li> Raspberry Pi 4 Case</li>
-            <li> 3.5A USB-C Raspberry Pi 4 Power Supply (US Plug) with Noise Filter</li>
-            <li> USB-C PiSwitch (On/Off Power Switch for Raspberry Pi 4) </li>
-            <li> Micro HDMI to Full HDMI Cable - 6 foot (Supports up to 4K 60p) </li>
-          </OL>
           Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements. There is a new option on raspberrypi.org that describes RPi as built into a keybaord (could be bulky in my use cases).
           <br>
           <a href="https://www.amazon.com/CanaKit-Raspberry-Starter-PRO-Kit/dp/B08QQ5KY1J/ref=sr_1_6?keywords=raspberry+pi+4&qid=1638205425&sr=8-6" style="color:blue">RPi 4 full kit</a>
