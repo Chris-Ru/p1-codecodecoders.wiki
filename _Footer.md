@@ -1,6 +1,4 @@
-# Deployment Guide
-
-## Instruction on purchasing and setting up a Raspberry Pi (RPi)
+# Deployment Guide  -  Instruction on purchasing and setting up a Raspberry Pi (RPi)
 
 # Raspberry Pi Purchase Guide/Recommendations
 
