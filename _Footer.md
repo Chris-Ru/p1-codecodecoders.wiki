@@ -28,27 +28,31 @@ $ sudo apt update
 
 $ sudo apt upgrade
 
-          <h3>Install Java Runtime Environment</h3>
+### Install Java Runtime Environment
 
-          <p>$ sudo apt install default-jre</p>
-          <p>$ java -version</p>
+$ sudo apt install default-jre
 
-
-          <h3>Install Java Development Kit</h3>
-
-          <p>$ sudo apt install default-jdk</p>
-          <p>$ javac -version</p>
+$ java -version
 
 
-          <h3>Maven is required to build project</h3>
+### Install Java Development Kit
 
-          <p>$ sudo apt update</p>
-          <p>$ sudo apt upgrade</p>
-          <p>$ sudo apt install maven</p>
-          <p>$ mvn -version</p>
+$ sudo apt install default-jdk
 
-          <p style="background-color: yellow; margin-right: 65%">If one of these aren't working or installing properly, check that your linux OS is up-to-date</p>
-        </details>
+$ javac -version
+
+
+### Maven is required to build project
+
+$ sudo apt update
+
+$ sudo apt upgrade
+
+$ sudo apt install maven
+
+$ mvn -version
+
+### If one of these aren't working or installing properly, check that your linux OS is up-to-date
 
         <details>
           <summary>Clone, build and test Java Web Application</summary>
