@@ -2,7 +2,10 @@
 
 ## Raspberry Pi Purchase Guide/Recommendations
 
-### RPi Recommended Specs
+<details>
+<summary>RPi Recommended Specs</summary>
+
+
 * Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM)
 * 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader
 * Raspberry Pi 4 Case
