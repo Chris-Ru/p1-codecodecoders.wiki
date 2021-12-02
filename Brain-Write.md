@@ -1,0 +1,7 @@
+- Login page 
+- Sport theme 
+- Dark/light mode 
+- Sports API 
+- BMI calculator integrated 
+- Database with search bar 
+- S CSS integration 
