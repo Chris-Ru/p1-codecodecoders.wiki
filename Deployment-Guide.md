@@ -1,10 +1,10 @@
 # Deployment Guide  -  Instruction on purchasing and setting up a Raspberry Pi (RPi)
 
-## Raspberry Pi Purchase Guide/Recommendations
-
+## Instruction on purchasing and setting up a Raspberry Pi (RPi)
 <details>
-<summary>RPi Recommended Specs</summary>
+  <summary>Click for Raspberry Pi 4 purchase!</summary>
 
+### RPi recommended specs
 
 * Raspberry Pi 4 4GB Model B with 1.5GHz 64-bit quad-core CPU (4GB RAM)
 * 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS, USB MicroSD Card Reader
@@ -15,8 +15,10 @@
 Purchase Notes:  Keyboard, Mouse, Monitor are optional.  RPi advantages over AWS: 1. One time cost  2. All kinds of tinker projects in IOT realm can be performed using GPIO pins.  As for purchase options, CanaKit (my prefered) has options on Amazon that meet the bulleted list of requirements.
 
 ### [RPi 4 Full Kit](https://www.amazon.com/CanaKit-Raspberry-Starter-PRO-Kit/dp/B08QQ5KY1J/ref=sr_1_6?keywords=raspberry+pi+4&qid=1638205425&sr=8-6)
+</details>
 
-
+<details>
+  <summary>Click for Raspberry Pi 4 OS and Software!</summary>
 RPi OS deployment preparation: RPi with NOOBS installed on SSD is very simple.  At boot select Raspberry Pi OS and you are on your way.  Since this will be private IP host on your home network, ultimately Port Forwarding is required to make your machine visible to the Internet.
 
 VNC Viewer can connect to the RPi for desktop display wirelessly. This is a full desktop remote display tool, whereas SSH is a terminal only option.  RealVNC lets you share full desktop with others(this is limited if you are using a free account). If you boot/reboot RPi, you need a monitor connected at reboot to maintain VNC screen share functionality, unless you have already set it to automatically set resolution when turned back on. This allows for the RPi to stay headless despite it being restarted or powered back on after losing power.
