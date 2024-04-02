@@ -103,7 +103,7 @@ $ sudo systemctl enable p1-codecodecoders
   <summary>Enable Nginx to retrieve Java Web Application on external request (Reverse Proxy)!</summary>
 
 File is located at /etc/nginx/sites-available/p1-codecodecoders 
-```
+```nginx
 server {
     listen 80;
     server_name p1-codecodecoders.cf;
